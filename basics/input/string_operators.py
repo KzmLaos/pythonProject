@@ -1,0 +1,11 @@
+print("Please enter the numbers of lives: ")
+lives = int(input())
+print("Please enter the energy level: ")
+energy_level = int(input())
+print("Please enter the shield level: ")
+shield_level = int(input())
+
+print("Health has been set")
+print(f"Lives: {'♡' * lives}")
+print(f"Energy: {'❖' * energy_level}")
+print(f"Shield: {'❖' * shield_level}")

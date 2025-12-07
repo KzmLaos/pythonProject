@@ -1,0 +1,7 @@
+print("Please enter a character for the eye: ")
+o = input()
+print("Beep's expression is now as follow: ")
+print("##########")
+print(f"#{o}\t\t{o}#")
+print("# ----   #")
+print("##########")
